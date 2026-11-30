@@ -1,0 +1,13 @@
+EVALUACIÓN T2 - GRUPO 18 - Franklin Cruz Hurtado (N00479340)
+Análisis de Algoritmos y Estrategias de Programación - UPN
+
+Requisitos: Python 3.10+ y matplotlib  ->  pip3 install matplotlib
+
+practica1_complejidad/complejidad.py                      python3 complejidad.py
+practica2_ordenamiento/ordenamientos.py                    python3 ordenamientos.py   (menú)
+practica3_backtracking/hanoi_gui.py                        python3 hanoi_gui.py       (interfaz)
+practica3_backtracking/caballo_gui.py                      python3 caballo_gui.py     (interfaz)
+practica4_programacion_dinamica/programacion_dinamica.py   python3 programacion_dinamica.py (menú)
+practica5_probabilista/detector_fraudes.py                 python3 detector_fraudes.py (interfaz)
+
+Los programas con interfaz o menú también aceptan --demo para mostrar las evidencias por consola.
